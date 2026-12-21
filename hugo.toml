@@ -1,15 +1,64 @@
 baseURL = "https://oldbajieer-svg.github.io/"
 languageCode = "zh-CN"
 title = "Leah's Blog"
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+
 [pagination]
   pagerSize = 10
 
+[module]
+  [[module.imports]]
+    path = "github.com/adityatelange/hugo-PaperMod"
+
 [params]
+  env = "production"
   description = "Java 后端开发，记录技术、项目和日常。"
   author = "Leah"
+  defaultTheme = "auto"
+  disableThemeToggle = false
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = false
+
+  [params.homeInfoParams]
+    Title = "你好，我是 Leah 👋"
+    Content = "Java 后端开发。这里记录技术、项目和日常折腾，踩过的坑都记下来。"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/oldbajieer-svg"
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "文章"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    identifier = "tags"
+    name = "标签"
+    url = "/tags/"
+    weight = 20
+  [[menu.main]]
+    identifier = "archives"
+    name = "归档"
+    url = "/archives/"
+    weight = 30
+  [[menu.main]]
+    identifier = "about"
+    name = "关于"
+    url = "/about/"
+    weight = 40
 
 [markup.goldmark.renderer]
   unsafe = true
 
 [markup.highlight]
-  style = "github"
+  noClasses = false
