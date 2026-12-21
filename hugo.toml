@@ -1,0 +1,15 @@
+baseURL = "https://oldbajieer-svg.github.io/"
+languageCode = "zh-CN"
+title = "Leah's Blog"
+[pagination]
+  pagerSize = 10
+
+[params]
+  description = "Java 后端开发，记录技术、项目和日常。"
+  author = "Leah"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.highlight]
+  style = "github"
